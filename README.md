@@ -76,4 +76,4 @@ This project successfully demonstrates a basic IoT-based soil moisture monitorin
 ---
 
 ## 👩‍💻 Author
-Sanjana M
+Sanjana.M
